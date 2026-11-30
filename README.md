@@ -188,3 +188,8 @@ explicit command-line arguments override their values.
 
 The implementation builds on PyTorch, torchdiffeq, and NeuralOperator.
 SFNO uses torch-harmonics; mesh processing uses PyVista and Open3D.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+Third-party dependencies and datasets retain their respective licenses.
