@@ -1,0 +1,14 @@
+
+numpy
+torch
+torchdiffeq
+pyvista>=0.43
+POT
+geomloss
+scipy
+open3d
+matplotlib
+tensorboard
+pykeops
+neuraloperator
+certifi
